@@ -1,0 +1,471 @@
+{
+  "timestamp": "2025-10-25T08:25:22.522340",
+  "ready_to_run": false,
+  "checks_performed": {
+    "backend": [
+      "Python syntax",
+      "Imports",
+      "File structure"
+    ],
+    "frontend": [
+      "JSX/JS syntax",
+      "React hooks",
+      "CSS syntax",
+      "Dependencies",
+      "File structure"
+    ]
+  },
+  "summary": {
+    "critical_errors": 0,
+    "errors": 3,
+    "warnings": 40,
+    "high_priority_missing": 17,
+    "medium_priority_missing": 5,
+    "low_priority_missing": 0
+  },
+  "critical_errors": [],
+  "errors": [
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 0,
+      "type": "IMPORT",
+      "message": "useState used but not imported from React",
+      "severity": "ERROR"
+    },
+    {
+      "file": "frontend/src/components/VideoUpload.jsx",
+      "line": 0,
+      "type": "IMPORT",
+      "message": "useState used but not imported from React",
+      "severity": "ERROR"
+    },
+    {
+      "file": "frontend/package.json",
+      "line": 0,
+      "type": "DEPENDENCY",
+      "message": "Missing dependencies: @mui/material (Material-UI components), react-router-dom (React routing)",
+      "severity": "ERROR"
+    }
+  ],
+  "warnings": [
+    {
+      "file": "backend/app/main.py",
+      "line": 58,
+      "type": "SYNTAX",
+      "message": "Potentially unclosed parenthesis",
+      "severity": "WARNING"
+    },
+    {
+      "file": "backend/app/celery_app.py",
+      "line": 25,
+      "type": "SYNTAX",
+      "message": "Potentially unclosed parenthesis",
+      "severity": "WARNING"
+    },
+    {
+      "file": "backend/app/celery_app.py",
+      "line": 66,
+      "type": "SYNTAX",
+      "message": "Potentially unclosed parenthesis",
+      "severity": "WARNING"
+    },
+    {
+      "file": "backend/app/celery_app.py",
+      "line": 91,
+      "type": "SYNTAX",
+      "message": "Potentially unclosed parenthesis",
+      "severity": "WARNING"
+    },
+    {
+      "file": "backend/app/services/video_generation.py",
+      "line": 44,
+      "type": "SYNTAX",
+      "message": "Potentially unclosed parenthesis",
+      "severity": "WARNING"
+    },
+    {
+      "file": "backend/app/services/video_generation.py",
+      "line": 59,
+      "type": "SYNTAX",
+      "message": "Potentially unclosed parenthesis",
+      "severity": "WARNING"
+    },
+    {
+      "file": "backend/app/services/video_generation.py",
+      "line": 76,
+      "type": "SYNTAX",
+      "message": "Potentially unclosed parenthesis",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/App.jsx",
+      "line": 30,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/App.jsx",
+      "line": 32,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/App.jsx",
+      "line": 33,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/App.jsx",
+      "line": 35,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 91,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 92,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 96,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 97,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 98,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 99,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 106,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 109,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 112,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 119,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 134,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 165,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 166,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 177,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 188,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 212,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 214,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 222,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 223,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 224,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 227,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 230,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 233,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/pages/Generate.jsx",
+      "line": 236,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/components/VideoPlayer.jsx",
+      "line": 6,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/components/VideoUpload.jsx",
+      "line": 31,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/components/VideoUpload.jsx",
+      "line": 32,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/components/VideoUpload.jsx",
+      "line": 36,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    },
+    {
+      "file": "frontend/src/components/VideoUpload.jsx",
+      "line": 38,
+      "type": "JSX",
+      "message": "Potentially unclosed JSX tag",
+      "severity": "WARNING"
+    }
+  ],
+  "missing_files": {
+    "high_priority": [
+      {
+        "path": "backend/app/routers",
+        "required_by": "app",
+        "category": "DIRECTORY",
+        "priority": "HIGH"
+      },
+      {
+        "path": "backend/app/services/auth_service.py",
+        "required_by": "services",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "backend/app/services/model_loader.py",
+        "required_by": "services",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "backend/app/services/vector_db.py",
+        "required_by": "services",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/main.jsx",
+        "required_by": "src",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/index.css",
+        "required_by": "src",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/pages/VideoLibrary.jsx",
+        "required_by": "pages",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/pages/Login.jsx",
+        "required_by": "pages",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/pages/Register.jsx",
+        "required_by": "pages",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/pages/Home.jsx",
+        "required_by": "pages",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/pages/CharacterManagement.jsx",
+        "required_by": "pages",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/components/Header.jsx",
+        "required_by": "components",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/components/VideoCard.jsx",
+        "required_by": "components",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/components/ProgressBar.jsx",
+        "required_by": "components",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/components/FileUpload.jsx",
+        "required_by": "components",
+        "category": "FILE",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/src/services",
+        "required_by": "src",
+        "category": "DIRECTORY",
+        "priority": "HIGH"
+      },
+      {
+        "path": "frontend/vite.config.js",
+        "required_by": "frontend",
+        "category": "FILE",
+        "priority": "HIGH"
+      }
+    ],
+    "medium_priority": [
+      {
+        "path": "backend/app/__init__.py",
+        "required_by": "app",
+        "category": "FILE",
+        "priority": "MEDIUM"
+      },
+      {
+        "path": "backend/app/schemas",
+        "required_by": "app",
+        "category": "DIRECTORY",
+        "priority": "MEDIUM"
+      },
+      {
+        "path": "backend/app/services/__init__.py",
+        "required_by": "services",
+        "category": "FILE",
+        "priority": "MEDIUM"
+      },
+      {
+        "path": "frontend/src/styles",
+        "required_by": "src",
+        "category": "DIRECTORY",
+        "priority": "MEDIUM"
+      },
+      {
+        "path": "frontend/public",
+        "required_by": "frontend",
+        "category": "DIRECTORY",
+        "priority": "MEDIUM"
+      }
+    ],
+    "low_priority": []
+  }
+}
